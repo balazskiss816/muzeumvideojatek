@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Múzeum Játék</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="interaction-message"></div>
+        <div id="examined-objects-count">Vizsgált tárgyak: 0/0</div>
+
+        
+        <div id="info-panel" class="hidden">
+            <h3 id="info-title"></h3>
+            <img id="info-image" src="" alt="Vizsgált tárgy képe" class="hidden"> 
+            <p id="info-text"></p>
+            <button id="info-close-button">Bezárás</button>
+        </div>
+
+        <div id="quiz-panel" class="hidden">
+            <p id="quiz-question"></p>
+            <input type="text" id="quiz-input">
+            <button id="quiz-submit-button">Válasz küldése</button>
+        </div>
+
+        <div id="game-finished-panel" class="hidden">
+            <h2 id="finished-message"></h2>
+            <button id="restart-button">Újrakezdés</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
